@@ -1,0 +1,6 @@
+2027-01-10 08:01:12 INFO miner started, axon serving on 0.0.0.0:8091
+2027-01-10 08:03:44 WARNING request timed out after 12s (validator 5ValA)
+2027-01-10 08:04:01 ERROR Connection refused when validator probed axon
+2027-01-10 08:05:30 ERROR CUDA out of memory. Tried to allocate 2.40 GiB
+2027-01-10 08:06:02 WARNING set_weights failed: rate limit, retry next epoch
+2027-01-10 08:07:19 INFO recovered, serving normally

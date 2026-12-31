@@ -1,0 +1,13 @@
+uid,hotkey,stake,incentive,emission,trust,active,last_update,validator_permit
+0,5ValA,"12,400.5",0,0,0.98,true,5000000,true
+1,5ValB,8200,0,0,0.41,true,4999900,true
+2,5MinA,120,42%,0.021,0,true,5000000,false
+3,5MinB,95,25%,0.012,0,true,4999950,false
+4,5MinC,60,18%,0.009,0,true,4999000,false
+5,5MinD,40,0,0,0,true,4990000,false
+6,5MinE,35,0,0,0,true,4980000,false
+7,5MinF,30,0,0,0,false,4970000,false
+8,5MinG,25,0,0,0,true,4999990,false
+8,5MinG2,26,5%,0.002,0,true,5000000,false
+9,5MinH,20,10%,0.005,0,true,4999980,false
+bad-row,5Broken,not-a-number,0,0,0,true,5000000,false
